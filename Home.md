@@ -13,3 +13,4 @@ Welcome to the pleasurable-ui wiki!
 * [Sprint review](https://github.com/SamaraFellaDina/pleasurable-ui/wiki/4.-Testen%F0%9F%A7%AA#sprint-review)
 * [Issues](https://github.com/fdnd-task/pleasurable-ui/issues?q=)
 * [Commits](https://github.com/fdnd-task/pleasurable-ui/compare/main...SamaraFellaDina:pleasurable-ui:main)
+* [code conventies](https://github.com/SamaraFellaDina/pleasurable-ui/wiki/1.-Analyse%F0%9F%94%8E#code-conventies)
